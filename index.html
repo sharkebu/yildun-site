@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yildun · Kelimelerin kökeni ve bağları</title>
-<meta name="description" content="Yildun: kelimelerin nereden geldiğini ve birbirine nasıl bağlandığını gösteren Türkçe uygulama. Google Play’de ücretsiz.">
+<meta name="description" content="Yildun: kelimelerin nereden geldiğini ve birbirine nasıl bağlandığını gösteren uygulama. Android ve iPhone’da ücretsiz, hesapsız ve reklamsız.">
 <meta name="theme-color" content="#0A1128">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
@@ -41,6 +41,7 @@
     <a href="#ag" data-nav="ag">Ağ</a>
     <a href="#oyunlar" data-nav="oyunlar">Oyunlar</a>
     <a href="#seyir" data-nav="seyir">Seyir</a>
+    <a href="#adlar" data-nav="adlar">Adlar</a>
     <a href="#plus" data-nav="plus">Yildun+</a>
   </nav>
   <span class="prog" aria-hidden="true"></span>
@@ -65,8 +66,9 @@
         </svg>
         <h1 id="ad">Yildun</h1>
         <p class="lede">Kelimeler nereden gelir, birbirine nasıl bağlanır?</p>
-        <p class="alt">Türkçe. Hesapsız, reklamsız.</p>
+        <p class="alt">Ücretsiz. Hesapsız, reklamsız.</p>
         <a class="cta" href="https://play.google.com/store/apps/details?id=com.astrocom.yildun&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z"/></svg>Google Play'den indir</a>
+        <p class="alt">iPhone'un mu var? <a href="https://apps.apple.com/tr/app/id6851824227">App Store'dan indir</a></p>
       </div>
       <figure class="hero-ph">
         <div class="ph-f"><img src="assets/ekran/01-ana-kadran-720.webp" srcset="assets/ekran/01-ana-kadran-400.webp 400w, assets/ekran/01-ana-kadran-720.webp 720w" sizes="(min-width: 900px) 320px, 62vw" width="720" height="1558" alt="Yildun ana sayfası: on sekiz dilimli gök kadranı, ortasında günün kelimesi" fetchpriority="high" decoding="async"></div>
@@ -124,11 +126,13 @@
       <h2 id="ek-b" class="rv">Gökten bir kelime seç.</h2>
       <p class="say rv" style="--d:.08s">Ana sayfa bir gök kadranı: her alan bir dilim, her kelime bir yıldız. Birine dokun, ağı açılsın.</p>
       <p class="sayac rv" style="--d:.16s" data-say>
-        <span><b data-n="2876">2876</b>kelime</span>
-        <span><b data-n="6601">6601</b>bağ</span>
+        <span><b data-n="3362">3.362</b>kelime</span>
+        <span><b data-n="8391">8.391</b>bağ</span>
         <span><b data-n="104">104</b>rota</span>
+        <span><b data-n="28">28</b>seyir</span>
         <span><b data-n="18">18</b>alan</span>
       </p>
+      <p class="not rv">Sayılar Android'deki 2.0.1 sürümünden. Bu sürüm baştan tasarlandı; bu sayfadaki ekranlar bir önceki sürümü, iPhone'da şimdi yüklü olanı gösteriyor.</p>
       <div class="phones fall" role="group" aria-label="Uygulamadan üç ekran">
       <figure class="ph rv">
         <div class="ph-f"><img src="assets/ekran/02-kelime-ag-720.webp" srcset="assets/ekran/02-kelime-ag-400.webp 400w, assets/ekran/02-kelime-ag-720.webp 720w" sizes="(min-width: 1000px) 300px, (min-width: 700px) 30vw, 66vw" width="720" height="1558" alt="Yildun’da Kehribar kelimesinin ağı: Saman, Elektron, Dilrüba ve Kehkeşan çevresinde; altta hikâye kartı" loading="lazy" decoding="async"></div>
@@ -211,7 +215,22 @@
         <figcaption><b>Yolun sonu</b>Kelimenin bütün biçimleri bir arada.</figcaption>
       </figure>
       </div>
-      <p class="not orta rv">Seyir, uygulamanın sonraki güncellemesiyle gelecek.</p>
+      <p class="not orta rv">Uygulamada 28 seyir var: çayın, kahvenin, lalenin, İpek Yolu’nun peşinden.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="adlar" data-sec="adlar" aria-labelledby="adl-b">
+    <div class="wrap duo plus">
+      <div>
+        <div class="thread"></div>
+        <h2 id="adl-b" class="rv">Senin adın da bir kelime.</h2>
+        <p class="say rv" style="--d:.08s">İki ad yaz, birinden ötekine kelime kelime bir yol açılsın.</p>
+        <dl class="defter rv" style="--d:.14s">
+          <div><dt>Ad ve soyadı</dt><dd>Adının, soyadının ve memleketinin hikâyesine bak.</dd></div>
+          <div><dt>Aile</dt><dd>Üç ile altı ad yaz; hepsi ortak bir kelimede birleşsin.</dd></div>
+          <div><dt>Paylaş</dt><dd>Sonucu kart ya da kısa video olarak gönder. Yazdığın adlar cihazında kalır; listede olmayan bir adın eklenmesini istersen yalnızca o ad gönderilir.</dd></div>
+        </dl>
+      </div>
     </div>
   </section>
 
@@ -222,7 +241,7 @@
         <h2 id="pl-b" class="rv">Yildun+</h2>
         <p class="say rv" style="--d:.08s">Şimdilik her şey ücretsiz. Yildun+ yakında geliyor.</p>
         <dl class="defter rv" style="--d:.14s">
-          <div><dt>Bugün</dt><dd>Bütün alanlar ve hikâyeler, Seyir, oyunlar, Pekiştir. Hepsi ücretsiz açık.</dd></div>
+          <div><dt>Bugün</dt><dd>Bütün alanlar ve hikâyeler, Seyir, Adlar, oyunlar, Pekiştir. Hepsi ücretsiz açık.</dd></div>
           <div class="arti"><dt>Yakında</dt><dd>Yildun+ ile yeni seyirler ve içerikler. Satış açılınca fiyatlar burada yazacak.</dd></div>
         </dl>
       </div>
@@ -240,6 +259,7 @@
       <h2 id="son-b" class="rv">Adı da bir kelime.</h2>
       <p class="say rv" style="--d:.08s">Yildun, Kutup Yıldızı’nın yanındaki sönük bir yıldız. Adı, Türkçe “yıldız”ın Avrupa’da bozulmuş yazımı.</p>
       <a class="cta rv" href="https://play.google.com/store/apps/details?id=com.astrocom.yildun&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb" style="--d:.16s"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z"/></svg>Google Play'den indir</a>
+      <p class="yaz rv" style="--d:.2s"><a href="https://apps.apple.com/tr/app/id6851824227">App Store'dan indir</a></p>
       <p class="yaz rv" style="--d:.24s">Bize yaz: <a href="mailto:tr.astrocom@gmail.com">tr.astrocom@gmail.com</a></p>
     </div>
   </section>
@@ -252,7 +272,7 @@
       <a href="gizlilik.html">Gizlilik politikası</a>
       <a href="kosullar.html">Abonelik koşulları</a>
     </nav>
-    <p>AstroCom · <a href="mailto:tr.astrocom@gmail.com">tr.astrocom@gmail.com</a></p>
+    <p><a href="https://www.astrocom.space/tr">AstroCom</a> · <a href="mailto:tr.astrocom@gmail.com">tr.astrocom@gmail.com</a></p>
     <p>Yazı tipleri <a href="assets/fonts/OFL-Fraunces.txt">Fraunces</a> ve <a href="assets/fonts/OFL-Manrope.txt">Manrope</a>, SIL Open Font License.</p>
   </div>
 </footer>

@@ -94,6 +94,9 @@ mark { background: none; color: var(--signal-hi); }
 @media (max-width: 430px) {
   .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .top nav a { font-size: .92rem; }
+  .brand svg { flex: none; }
+  .top nav a { padding: 0 7px; }
+  .top nav a::after { left: 7px; right: 7px; }
 }
 
 /* ——— ortak düzen ——— */

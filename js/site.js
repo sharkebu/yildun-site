@@ -77,7 +77,7 @@
       var step = function (now) {
         if (!t0) t0 = now;
         var p = clamp((now - t0) / dur, 0, 1), e = 1 - Math.pow(1 - p, 3);
-        b.textContent = String(Math.round(n * e));
+        b.textContent = Math.round(n * e).toLocaleString('tr-TR');
         if (p < 1) w.requestAnimationFrame(step);
       };
       w.requestAnimationFrame(step);
